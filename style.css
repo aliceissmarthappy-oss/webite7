@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fffaf2;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+.header {
+  background: #fff6dc;
+  padding: 15px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #c8a96a;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+}
+
+/* ===== Banner ===== */
+.banner {
+  background: url(R17118_EZTABLE_1101_1_3d74fc2c24.webp) center/cover no-repeat;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-text {
+  background: rgba(255,255,255,0.8);
+  padding: 30px 50px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.banner-text h1 {
+  font-size: 36px;
+  color: #c8a96a;
+}
+
+/* ===== About ===== */
+.about, .menu, .combo {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.about p {
+  margin-top: 20px;
+  color: #666;
+}
+
+/* ===== Menu ===== */
+.menu-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 30px;
+}
+
+.card {
+ aspect-ratio: 1 / 1;   /* 正方形 */
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+ width: 100%;
+  height: 70%;          /* 上面是圖片 */
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px 0 5px;
+}
+
+.card p {
+  padding-bottom: 15px;
+  font-size: 14px;
+  color: #777;
+  height: 15%;          /* 下面是文字 */
+}
+
+/* ===== Combo ===== */
+.combo-box {
+  display: grid;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.combo-item {
+  display: flex;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.combo-item img {
+  width: 260px;         
+  object-fit: cover;
+}
+
+.combo-item div {
+  padding: 26px;      
+  text-align: left;
+}
+
+.combo-item h3{font-size: 20px;     }
+.combo-item p{font-size: 15px;}
+.combo-item span {
+   font-size: 20px;
+  color: #c8a96a;
+  font-weight: bold;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: #fff1c9;
+  text-align: center;
+  padding: 40px 10px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  color: #666;
+}
+
+/* ===== RWD ===== */
+@media (max-width: 768px) {
+  .combo-item {
+    flex-direction: column;
+  }
+
+  .combo-item img {
+    width: 100%;
+    height: 200px;
+  }
+
+  .banner-text h1 {
+    font-size: 26px;
+  }
+}
